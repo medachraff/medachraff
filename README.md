@@ -15,7 +15,7 @@
 
 <p align="center">
 <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,cpp,solidity" /></br>
+    <img src="https://skillicons.dev/icons?i=py,jupyter,cpp,solidity" /></br>
     <img src="https://skillicons.dev/icons?i=html,css,php,js,ts,react,nextjs,redux,tailwind,nodejs,express,electron," /></br>
     <img src="https://skillicons.dev/icons?i=blender,unity" /></br>
     <img src="https://skillicons.dev/icons?i=ai,ps,pr,ae,xd,figma" /></br>
