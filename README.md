@@ -2,10 +2,11 @@
 
 
 
-<h3 align="center">A passionate </h3>
+<h3 align="center">An engineering student at ENIS who is interested in</h3>
 
 <p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1000&color=023E8A&center=true&vCenter=true&width=435&lines=Full+Stack+Devoloper;Mobile+Developer" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1000&color=023E8A&center=true&vCenter=true&width=435&lines=AI;ML+OPS;embedded
++systems" alt="Typing SVG" /></a>
 </p>
 
 <h3 align="center">from <font color="red">Tunisia</font> </h3>
